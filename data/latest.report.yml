@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2027-01-01T04:51:53Z
+  collectedAt: 2027-01-02T04:21:33Z
 timeline:
   created: 2025-01-17
   lastCommit: 2026-07-11
@@ -17,11 +17,11 @@ timeline:
 popularity:
   star: 2643
   watcher: 12
-  fork: 576
+  fork: 577
   release: 0
   contributor: 97
-  pullRequest: 1220
-  issue: 258
+  pullRequest: 1221
+  issue: 261
 language:
   Python: 2516361
   Shell: 1987054
@@ -53,7 +53,7 @@ language:
 totalBytes: 5873052
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 0
     openPR: 0
@@ -61,7 +61,7 @@ recent:
     openIssue: 0
     commit: 0
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 0
     openPR: 0
@@ -69,7 +69,7 @@ recent:
     openIssue: 0
     commit: 0
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 0
     openPR: 0
@@ -77,7 +77,7 @@ recent:
     openIssue: 0
     commit: 0
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 0
     mergedPR: 0
     openPR: 0
@@ -85,7 +85,7 @@ recent:
     openIssue: 0
     commit: 0
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 0
     mergedPR: 0
     openPR: 0
@@ -93,7 +93,7 @@ recent:
     openIssue: 0
     commit: 0
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 0
     mergedPR: 0
     openPR: 0
@@ -103,13 +103,13 @@ recent:
 total:
   release: 0
   mergedPR: 748
-  openPR: 200
-  closedIssue: 135
-  openIssue: 123
+  openPR: 201
+  closedIssue: 136
+  openIssue: 125
   commit: 904
 ---
 path: /home/runner/.x-repo/github.com/laude-institute/terminal-bench
-collectedAt: 2027-01-01T04:52:03Z
+collectedAt: 2027-01-02T04:21:39Z
 loc:
   Json:
     code: 63001
